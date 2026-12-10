@@ -805,6 +805,7 @@ Also, a leaderboard should be included if only:
 | ---- | ----------- |
 | [ATOM Relative Adoption Metric](https://atomproject.ai/relative-adoption-metric) | ATOM Relative Adoption Metric tracks and evaluates the relative adoption and usage of AI models. |
 | [Devtoolwatch Board](https://index.devtoolwatch.com/) | Devtoolwatch Board tracks 500+ AI developer tools and ranks them weekly by usage: new GitHub stars and npm/PyPI download growth, with a CSV and the source behind every number. |
+| [Madad AI](https://madad-ai.com/) | Madad AI is a daily-updated leaderboard of the most popular AI chatbots in Israel, based on App Store rankings and AI usage data. |
 
 ## Company Ranking
 
